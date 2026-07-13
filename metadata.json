@@ -1,0 +1,6 @@
+{
+  "name": "Audio to Video Generator",
+  "description": "Convert audio files into high-quality videos with customizable backgrounds, real-time dynamic audio visualizers, and customizable text overlays.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
